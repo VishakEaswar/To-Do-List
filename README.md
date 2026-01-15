@@ -1,3 +1,56 @@
+# 📝 Advanced Task Manager
+
+This is a **modern Task Manager web app** built with **Angular 21**.  
+You can **add, edit, delete, and organize tasks** with categories, colors, and due dates.  
+
+---
+
+## Features
+
+- Add tasks with **title**, **due date**, **category**, and **color**.
+- **Edit tasks**: change title, due date, color, or mark as completed.
+- **Drag & drop** tasks between categories.
+- **Undo / redo** changes (Ctrl+Z / Ctrl+Y).
+- **Search tasks** by title.
+- **Highlight overdue tasks** automatically.
+- **Export tasks** to CSV or PDF.
+- **LocalStorage support**: tasks are saved even after closing the browser.
+
+---
+
+## Categories & Colors
+
+| Category    | Color |
+|------------|-------|
+| Urgent      | 🔴 Red |
+| Important   | 🟠 Orange |
+| Today       | 🟡 Yellow |
+| Tomorrow    | 🔵 Blue |
+| Upcoming    | 🟣 Cyan |
+| Completed   | 🟢 Green |
+
+---
+
+## Prerequisites (What you need to install)
+
+1. **Node.js** – JavaScript runtime. Download and install:  
+[https://nodejs.org](https://nodejs.org)
+
+2. **npm** – Comes with Node.js, used to install packages.  
+Check version:  
+```bash
+npm -v
+Angular CLI – Angular command-line tool to run and build Angular apps.
+Install globally:
+
+npm install -g @angular/cli
+Check version:
+
+
+ng version
+Code Editor – like VS Code to view and edit files.
+https://code.visualstudio.com
+```
 # ToDoList
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.0.
@@ -57,3 +110,4 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+"# To-Do-List" 

@@ -1,0 +1,97 @@
+.dashboard-bg {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #f0f4ff, #e6ebf5);
+}
+
+/* Top bar */
+.top-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+}
+
+.top-actions {
+  display: flex;
+  gap: .5rem;
+  flex-wrap: wrap;
+}
+
+/* Add panel */
+.add-panel {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 1.2rem;
+  box-shadow: 0 12px 30px rgba(0,0,0,.08);
+}
+
+/* Timeline task */
+.timeline-task {
+  background: #ffffff;
+  border-left: 6px solid;
+  border-radius: 10px;
+  padding: .8rem;
+  margin-bottom: .8rem;
+  transition: box-shadow .2s ease, transform .2s ease;
+}
+
+.timeline-task:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0,0,0,.12);
+}
+
+.timeline-task.overdue {
+  background: #fff0f0;
+  border-left-color: #dc3545 !important;
+}
+
+/* Accordion */
+.accordion-button {
+  border-radius: 12px !important;
+}
+
+.accordion-item {
+  border: none;
+  background: transparent;
+}
+/* Category Colors for Accordion Headers */
+.accordion-button.urgent {
+    border: 2px solid #e53935; /* red border */
+    color: #e53935;
+    border-radius: 4px;
+}
+.accordion-button.important {
+    border: 2px solid #fb8c00; /* orange border */
+    color: #fb8c00;
+    border-radius: 4px;
+}
+.accordion-button.today {
+    border: 2px solid #fdd835; /* yellow border */
+    color: #fdd835;
+    border-radius: 4px;
+}
+.accordion-button.tomorrow {
+    border: 2px solid #1e88e5; /* blue border */
+    color: #1e88e5;
+    border-radius: 4px;
+}
+.accordion-button.upcomming {
+    border: 2px solid #0cddf0; /* cyan border */
+    color: #0cddf0;
+    border-radius: 4px;
+}
+.accordion-button.completed {
+    border: 2px solid #00c853; /* green border */
+    color: #00c853;
+    border-radius: 4px;
+}
+
+
+/* Task card border left colors per category (if not manually set) */
+.timeline-task.urgent { border-left-color: #e53935; }
+.timeline-task.important { border-left-color: #fb8c00; }
+.timeline-task.today { border-left-color: #fdd835; }
+.timeline-task.tomorrow { border-left-color: #1e88e5; }
+.timeline-task.upcomming { border-left-color: #0cddf0; }
+.timeline-task.completed { border-left-color: #00c853; }
